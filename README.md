@@ -1,4 +1,4 @@
-# Student Performance and Attendance Dashboard created by "Satyam Verma"
+# Student Performance and Attendance Dashboard created by "Sambhav Choudhary"
 
 ## Project Overview
 This project analyzes student academic performance and attendance using Python, Oracle SQL, and Power BI.
